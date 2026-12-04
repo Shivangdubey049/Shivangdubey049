@@ -1,6 +1,6 @@
 <!--
-  Profile README for Shivangdubey049
-  Repo name must be exactly: Shivangdubey049
+  Profile README for SHEESHNAAG
+  Repo name must be exactly: SHEESHNAAG
   Files: README.md, assets/terminal.svg, .github/workflows/snake.yml
 -->
 
@@ -97,7 +97,7 @@
 
 <div align="center">
 
-[![OracleShield](https://github-readme-stats.vercel.app/api/pin/?username=Shivangdubey049&repo=OracleShield&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=00ff9c)](https://github.com/Shivangdubey049/OracleShield)
+[![OracleShield](https://github-readme-stats.vercel.app/api/pin/?username=SHEESHNAAG&repo=OracleShield&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=00ff9c)](https://github.com/SHEESHNAAG/OracleShield)
 
 **SIH26153 · National Technical Research Organisation (NTRO)**
 
@@ -149,10 +149,10 @@
 
 <div align="center">
 
-[![autoattendify](https://github-readme-stats.vercel.app/api/pin/?username=Shivangdubey049&repo=autoattendify&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/Shivangdubey049/autoattendify)
-[![carbon-wise-commute](https://github-readme-stats.vercel.app/api/pin/?username=Shivangdubey049&repo=carbon-wise-commute&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/Shivangdubey049/carbon-wise-commute)
+[![autoattendify](https://github-readme-stats.vercel.app/api/pin/?username=SHEESHNAAG&repo=autoattendify&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/SHEESHNAAG/autoattendify)
+[![carbon-wise-commute](https://github-readme-stats.vercel.app/api/pin/?username=SHEESHNAAG&repo=carbon-wise-commute&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/SHEESHNAAG/carbon-wise-commute)
 
-[![curivo](https://github-readme-stats.vercel.app/api/pin/?username=Shivangdubey049&repo=curivo&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/Shivangdubey049/curivo)
+[![curivo](https://github-readme-stats.vercel.app/api/pin/?username=SHEESHNAAG&repo=curivo&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&border_color=1f2937)](https://github.com/SHEESHNAAG/curivo)
 
 </div>
 
@@ -168,13 +168,13 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Shivangdubey049&show_icons=true&include_all_commits=true&count_private=true&border_color=00ff9c&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&ring_color=00e5ff" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shivangdubey049&layout=compact&langs_count=6&border_color=00e5ff&bg_color=0a0e14&title_color=00e5ff&text_color=c9d1d9" alt="languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SHEESHNAAG&show_icons=true&include_all_commits=true&count_private=true&border_color=00ff9c&bg_color=0a0e14&title_color=00ff9c&text_color=c9d1d9&icon_color=00e5ff&ring_color=00e5ff" alt="stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHEESHNAAG&layout=compact&langs_count=6&border_color=00e5ff&bg_color=0a0e14&title_color=00e5ff&text_color=c9d1d9" alt="languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Shivangdubey049&background=0A0E14&border=FF2E63&ring=00FF9C&fire=00E5FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="streak" />
+<img src="https://streak-stats.demolab.com/?user=SHEESHNAAG&background=0A0E14&border=FF2E63&ring=00FF9C&fire=00E5FF&currStreakLabel=00FF9C&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="streak" />
 
 
-<img src="https://raw.githubusercontent.com/Shivangdubey049/Shivangdubey049/output/github-snake-dark.svg" width="98%" alt="contribution snake" />
+<img src="https://raw.githubusercontent.com/SHEESHNAAG/SHEESHNAAG/output/github-snake-dark.svg" width="98%" alt="contribution snake" />
 
 </div>
 
